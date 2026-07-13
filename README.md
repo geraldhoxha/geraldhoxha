@@ -10,17 +10,13 @@
   Backend systems · Cloud-native services · Applied ML · Full-stack delivery
 </p>
 
-<p align="center">
-  <a href="https://github.com/geraldhoxha">
-    <img src="https://img.shields.io/badge/GitHub-geraldhoxha-181717?style=flat-square&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/geraldhoxha">
-    <img src="https://img.shields.io/badge/LinkedIn-Gerald%20Hoxha-0A66C2?style=flat-square&logo=linkedin" />
-  </a>
-  <a href="https://medium.com/@gerald.hoxha94">
-    <img src="https://img.shields.io/badge/Medium-Articles-000000?style=flat-square&logo=medium" />
-  </a>
-</p>
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-geraldhoxha-gray?style=flat-circle&logo=github&labelColor=black&logoColor=white)](https://github.com/geraldhoxha)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gerald_Hoxha-gray?style=flat-circle&logo=linkedin&labelColor=0077b5&logoColor=white)](https://www.linkedin.com/in/geraldhoxha)
+[![Website](https://img.shields.io/badge/Website-geraldhoxha.me-gray?style=flat-circle&labelColor=4f46e5&logoColor=white)](https://geraldhoxha.me)
+
+</div>
 
 ---
 
